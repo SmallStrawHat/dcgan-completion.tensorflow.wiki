@@ -5,6 +5,10 @@
 >http://vis-www.cs.umass.edu/lfw/
 
 ## Issues
+### NotFoundError (see above for traceback): Key discriminator/d_bn0/beta not found in checkpoint 
+>https://github.com/bamos/dcgan-completion.tensorflow/issues/51
+根据@yfor1008的解决方案，成功处理上面的问题。
+
 ### execute this commend:
 ./openface/util/align-dlib.py data/dcgan-completion.tensorflow/data/your-dataset/raw align innerEyesAndBottomLip data/dcgan-completion.tensorflow/data/your-dataset/aligned --size 64
 
