@@ -12,6 +12,10 @@
 
 ### execute this commend:
 ./openface/util/align-dlib.py data/dcgan-completion.tensorflow/data/your-dataset/raw align innerEyesAndBottomLip data/dcgan-completion.tensorflow/data/your-dataset/aligned --size 64
+* 问题：No mpdel name 'openface'：
+  解决：
+    1. import sys
+    2. sys.path.append("/home/cat/git_file/openface/")
 
 * 问题：No mpdel name 'dlib'：
   解决：sudo pip3 install dlib
