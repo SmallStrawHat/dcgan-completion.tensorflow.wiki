@@ -7,6 +7,7 @@
 ## Issues
 ### NotFoundError (see above for traceback): Key discriminator/d_bn0/beta not found in checkpoint 
 >https://github.com/bamos/dcgan-completion.tensorflow/issues/51
+
 根据@yfor1008的解决方案，成功处理上面的问题。
 
 ### execute this commend:
